@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "251640913630",
+    "project_id": "pioneer-4e694",
+    "storage_bucket": "pioneer-4e694.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:251640913630:android:2d0afa126dd725c3abec4f",
+        "android_client_info": {
+          "package_name": "com.oxivesolutions.erp.ebreadymix"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-ehCzOdR-fhNhhA4RJLfua4SfMMdVAV0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

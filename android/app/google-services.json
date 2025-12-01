@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "617556485876",
+    "firebase_url": "https://eb-ready-mix.firebaseio.com",
+    "project_id": "eb-ready-mix",
+    "storage_bucket": "eb-ready-mix.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:617556485876:android:72ac8885b2ca3bd1",
+        "android_client_info": {
+          "package_name": "com.oxivesolutions.erp.ebreadymix"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "617556485876-hquee4g8p4hk4o7o8rblv073b1pvat8n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDvXKU2WWNEwCVRCwmgZDjgm9M2pA0R11A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "617556485876-hquee4g8p4hk4o7o8rblv073b1pvat8n.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "617556485876-c2vqfn7ma362ght67pfma83epvi3o1qa.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.ebreadymix.ebreadymix"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

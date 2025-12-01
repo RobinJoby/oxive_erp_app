@@ -1,0 +1,2 @@
+D:/OXIVE_APP/emiratesbetion/android/app/.cxx/Debug/1v6p6p1z/x86/CMakeFiles/edit_cache.dir
+D:/OXIVE_APP/emiratesbetion/android/app/.cxx/Debug/1v6p6p1z/x86/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,65 @@
+name: oxive
+description: A new Flutter project.
+version: 4.3.0+3
+environment: 
+  sdk: '>=2.12.0 <3.0.0'
+dependencies:
+  get: ^4.6.6
+  shared_preferences: ^2.3.1
+  freezed_annotation: ^2.4.4
+  fluttertoast: ^8.2.14
+  circular_gradient_spinner: ^0.0.3
+  art_sweetalert: ^0.0.5
+  drop_down_search_field: ^1.0.4
+  calendar_date_picker2: ^1.1.5
+  analog_clock_picker: ^0.0.6
+  dropdown_button2: ^2.3.8
+  contained_tab_bar_view: ^0.8.0
+  signature: ^5.5.0
+  flutter_barcode_scanner_sit: ^1.0.6
+  flutter: 
+    sdk: flutter
+  cached_network_image: ^3.3.0
+  flutter_svg: ^2.0.9
+  flutter_svg_provider: ^1.0.7
+  flutter_pdfview: ^1.0.1
+  http: ^1.2.2
+  intl: ^0.17.0
+  permission_handler: ^11.3.1
+  animated_custom_dropdown: ^3.1.1
+  date_time_picker: ^2.0.0
+  string_capitalize: ^0.0.10
+  firebase_messaging: ^15.1.4
+  firebase_core: ^3.7.0
+  google_maps_flutter: ^2.9.0
+  searchfield: ^1.1.7
+  device_type: ^0.0.6
+  location: ^7.0.1
+  latlong2: ^0.9.1
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter: 
+  uses-material-design: true
+  assets: 
+    - assets/
+    - assets/images/
+  fonts:
+    - family: Quicksand
+      fonts: 
+        - asset: assets/fonts/QuicksandMedium.ttf
+          weight: 500
+    - family: Poppins
+      fonts: 
+        - asset: assets/fonts/PoppinsMedium.ttf
+          weight: 500
+        - asset: assets/fonts/PoppinsBold.ttf
+          weight: 700
+        - asset: assets/fonts/PoppinsRegular.ttf
+          weight: 400
+        - asset: assets/fonts/PoppinsSemiBold.ttf
+          weight: 600
+    - family: Nunito
+      fonts: 
+        - asset: assets/fonts/NunitoExtraBold.ttf
+          weight: 800
